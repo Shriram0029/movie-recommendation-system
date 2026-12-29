@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 240" width="1200" height="240" role="img" aria-label="Technology Stack Ecosystem">
+  <title>Technology Stack Ecosystem</title>
+  <defs>
+    <linearGradient id="cinGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#D97706"/>
+      <stop offset="50%" stop-color="#DB2777"/>
+      <stop offset="100%" stop-color="#7C3AED"/>
+    </linearGradient>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFDF9"/>
+      <stop offset="100%" stop-color="#F5F3FF"/>
+    </linearGradient>
+    <marker id="arrAmber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#D97706"/>
+    </marker>
+    <marker id="arrRose" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#DB2777"/>
+    </marker>
+    <marker id="arrViolet" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#7C3AED"/>
+    </marker>
+  </defs>
+  <rect width="1200" height="240" rx="14" fill="url(#bgGrad)" stroke="#DDD6FE" stroke-width="1.5"/>
+
+  <text x="40" y="40" font-family="ui-monospace, monospace" font-size="12" font-weight="700" fill="#7C3AED">TECHNOLOGY STACK · VERIFIED DEPENDENCIES</text>
+
+  <rect x="40" y="68" width="210" height="136" rx="10" fill="#FFFFFF" stroke="#D97706"/>
+  <text x="56" y="98" font-family="ui-monospace, monospace" font-size="10.5" font-weight="700" fill="#D97706">DATA PROCESSING</text>
+  <text x="56" y="134" font-family="system-ui, sans-serif" font-size="15" font-weight="700" fill="#0F172A">Pandas 2.1.4</text>
+  <text x="56" y="160" font-family="ui-monospace, monospace" font-size="12" fill="#475569">NumPy 1.26.2</text>
+
+  <rect x="266" y="68" width="210" height="136" rx="10" fill="#FFFFFF" stroke="#DB2777"/>
+  <text x="282" y="98" font-family="ui-monospace, monospace" font-size="10.5" font-weight="700" fill="#DB2777">MACHINE LEARNING</text>
+  <text x="282" y="134" font-family="system-ui, sans-serif" font-size="15" font-weight="700" fill="#0F172A">Scikit-learn 1.3.2</text>
+  <text x="282" y="160" font-family="ui-monospace, monospace" font-size="12" fill="#475569">TF-IDF &amp; Cosine</text>
+
+  <rect x="492" y="68" width="210" height="136" rx="10" fill="#FFFFFF" stroke="#7C3AED"/>
+  <text x="508" y="98" font-family="ui-monospace, monospace" font-size="10.5" font-weight="700" fill="#7C3AED">APPLICATION UI</text>
+  <text x="508" y="134" font-family="system-ui, sans-serif" font-size="15" font-weight="700" fill="#0F172A">Streamlit 1.29.0</text>
+  <text x="508" y="160" font-family="ui-monospace, monospace" font-size="12" fill="#475569">difflib (stdlib)</text>
+
+  <rect x="718" y="68" width="210" height="136" rx="10" fill="#FFFFFF" stroke="#D97706"/>
+  <text x="734" y="98" font-family="ui-monospace, monospace" font-size="10.5" font-weight="700" fill="#D97706">PERSISTENCE</text>
+  <text x="734" y="134" font-family="system-ui, sans-serif" font-size="15" font-weight="700" fill="#0F172A">Pickle (stdlib)</text>
+  <text x="734" y="160" font-family="ui-monospace, monospace" font-size="12" fill="#475569">movies.pkl / sim.pkl</text>
+
+  <rect x="944" y="68" width="210" height="136" rx="10" fill="#FFFFFF" stroke="#DB2777"/>
+  <text x="960" y="98" font-family="ui-monospace, monospace" font-size="10.5" font-weight="700" fill="#DB2777">ENVIRONMENT</text>
+  <text x="960" y="134" font-family="system-ui, sans-serif" font-size="15" font-weight="700" fill="#0F172A">Python 3.10+</text>
+  <text x="960" y="160" font-family="ui-monospace, monospace" font-size="12" fill="#475569">Jupyter Notebook</text>
+</svg>

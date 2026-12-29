@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 360" width="1200" height="360" role="img" aria-label="Offline Preprocessing and Online Streamlit Architecture">
+  <title>Offline Preprocessing and Online Streamlit Architecture</title>
+  <defs>
+    <linearGradient id="cinGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#F59E0B"/>
+      <stop offset="50%" stop-color="#EC4899"/>
+      <stop offset="100%" stop-color="#8B5CF6"/>
+    </linearGradient>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#090B14"/>
+      <stop offset="100%" stop-color="#24132F"/>
+    </linearGradient>
+    <marker id="arrAmber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#F59E0B"/>
+    </marker>
+    <marker id="arrRose" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#EC4899"/>
+    </marker>
+    <marker id="arrViolet" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#8B5CF6"/>
+    </marker>
+  </defs>
+  <rect width="1200" height="360" rx="14" fill="url(#bgGrad)" stroke="#2E2A4A" stroke-width="1.5"/>
+
+  <text x="40" y="40" font-family="ui-monospace, monospace" font-size="12" font-weight="700" fill="#F59E0B">SYSTEM ARCHITECTURE · OFFLINE TRAINING VS ONLINE INFERENCE</text>
+
+  <!-- Offline Zone -->
+  <rect x="40" y="58" width="1120" height="128" rx="12" fill="#161827" stroke="#F59E0B" stroke-width="1.2"/>
+  <text x="58" y="82" font-family="ui-monospace, monospace" font-size="11" font-weight="700" fill="#F59E0B">OFFLINE PIPELINE (JUPYTER NOTEBOOK)</text>
+
+  <rect x="58" y="98" width="190" height="68" rx="8" fill="#090B14" stroke="#2E2A4A"/>
+  <text x="153" y="126" text-anchor="middle" font-family="ui-monospace, monospace" font-size="12" font-weight="700" fill="#F8FAFC">movies.csv</text>
+  <text x="153" y="146" text-anchor="middle" font-family="ui-monospace, monospace" font-size="11" fill="#B9B5C9">4,803 × 24</text>
+
+  <line x1="248" y1="132" x2="288" y2="132" stroke="#F59E0B" stroke-width="2" marker-end="url(#arrAmber)"/>
+
+  <rect x="294" y="98" width="210" height="68" rx="8" fill="#090B14" stroke="#2E2A4A"/>
+  <text x="399" y="126" text-anchor="middle" font-family="ui-monospace, monospace" font-size="12" font-weight="700" fill="#F8FAFC">Feature Engineering</text>
+  <text x="399" y="146" text-anchor="middle" font-family="ui-monospace, monospace" font-size="11" fill="#B9B5C9">fillna('') + concat 5</text>
+
+  <line x1="504" y1="132" x2="544" y2="132" stroke="#F59E0B" stroke-width="2" marker-end="url(#arrAmber)"/>
+
+  <rect x="550" y="98" width="200" height="68" rx="8" fill="#090B14" stroke="#2E2A4A"/>
+  <text x="650" y="126" text-anchor="middle" font-family="ui-monospace, monospace" font-size="12" font-weight="700" fill="#F8FAFC">TfidfVectorizer()</text>
+  <text x="650" y="146" text-anchor="middle" font-family="ui-monospace, monospace" font-size="11" fill="#B9B5C9">(4803, 17318) CSR</text>
+
+  <line x1="750" y1="132" x2="790" y2="132" stroke="#F59E0B" stroke-width="2" marker-end="url(#arrAmber)"/>
+
+  <rect x="796" y="98" width="180" height="68" rx="8" fill="#090B14" stroke="#2E2A4A"/>
+  <text x="886" y="126" text-anchor="middle" font-family="ui-monospace, monospace" font-size="12" font-weight="700" fill="#F8FAFC">cosine_similarity</text>
+  <text x="886" y="146" text-anchor="middle" font-family="ui-monospace, monospace" font-size="11" fill="#B9B5C9">(4803, 4803) float64</text>
+
+  <line x1="976" y1="132" x2="1012" y2="132" stroke="#EC4899" stroke-width="2" marker-end="url(#arrRose)"/>
+
+  <rect x="1018" y="98" width="124" height="68" rx="8" fill="#090B14" stroke="#EC4899"/>
+  <text x="1080" y="126" text-anchor="middle" font-family="ui-monospace, monospace" font-size="11.5" font-weight="700" fill="#EC4899">Pickle Export</text>
+  <text x="1080" y="146" text-anchor="middle" font-family="ui-monospace, monospace" font-size="10.5" fill="#B9B5C9">movies &amp; sim</text>
+
+  <!-- Online Zone -->
+  <rect x="40" y="206" width="1120" height="128" rx="12" fill="#161827" stroke="#8B5CF6" stroke-width="1.2"/>
+  <text x="58" y="230" font-family="ui-monospace, monospace" font-size="11" font-weight="700" fill="#8B5CF6">ONLINE APPLICATION (app.py · STREAMLIT)</text>
+
+  <rect x="58" y="246" width="200" height="68" rx="8" fill="#090B14" stroke="#2E2A4A"/>
+  <text x="158" y="274" text-anchor="middle" font-family="ui-monospace, monospace" font-size="12" font-weight="700" fill="#F8FAFC">User Movie Input</text>
+  <text x="158" y="294" text-anchor="middle" font-family="ui-monospace, monospace" font-size="11" fill="#B9B5C9">st.text_input()</text>
+
+  <line x1="258" y1="280" x2="304" y2="280" stroke="#8B5CF6" stroke-width="2" marker-end="url(#arrViolet)"/>
+
+  <rect x="310" y="246" width="220" height="68" rx="8" fill="#090B14" stroke="#2E2A4A"/>
+  <text x="420" y="274" text-anchor="middle" font-family="ui-monospace, monospace" font-size="12" font-weight="700" fill="#F8FAFC">difflib Fuzzy Match</text>
+  <text x="420" y="294" text-anchor="middle" font-family="ui-monospace, monospace" font-size="11" fill="#B9B5C9">get_close_matches()[0]</text>
+
+  <line x1="530" y1="280" x2="576" y2="280" stroke="#8B5CF6" stroke-width="2" marker-end="url(#arrViolet)"/>
+
+  <rect x="582" y="246" width="240" height="68" rx="8" fill="#090B14" stroke="#2E2A4A"/>
+  <text x="702" y="274" text-anchor="middle" font-family="ui-monospace, monospace" font-size="12" font-weight="700" fill="#F8FAFC">Similarity Lookup</text>
+  <text x="702" y="294" text-anchor="middle" font-family="ui-monospace, monospace" font-size="11" fill="#B9B5C9">sorted(enumerate)[1:6]</text>
+
+  <line x1="822" y1="280" x2="868" y2="280" stroke="#EC4899" stroke-width="2" marker-end="url(#arrRose)"/>
+
+  <rect x="874" y="246" width="268" height="68" rx="8" fill="#090B14" stroke="#EC4899"/>
+  <text x="1008" y="274" text-anchor="middle" font-family="ui-monospace, monospace" font-size="12" font-weight="700" fill="#EC4899">Streamlit Output</text>
+  <text x="1008" y="294" text-anchor="middle" font-family="ui-monospace, monospace" font-size="11" fill="#B9B5C9">5 Recommended Titles</text>
+</svg>

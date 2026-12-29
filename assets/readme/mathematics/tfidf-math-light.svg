@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 270" width="1200" height="270" role="img" aria-label="TF-IDF Mathematical Foundation">
+  <title>TF-IDF Mathematical Foundation</title>
+  <defs>
+    <linearGradient id="cinGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#D97706"/>
+      <stop offset="50%" stop-color="#DB2777"/>
+      <stop offset="100%" stop-color="#7C3AED"/>
+    </linearGradient>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFDF9"/>
+      <stop offset="100%" stop-color="#F5F3FF"/>
+    </linearGradient>
+    <marker id="arrAmber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#D97706"/>
+    </marker>
+    <marker id="arrRose" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#DB2777"/>
+    </marker>
+    <marker id="arrViolet" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#7C3AED"/>
+    </marker>
+  </defs>
+  <rect width="1200" height="270" rx="14" fill="url(#bgGrad)" stroke="#DDD6FE" stroke-width="1.5"/>
+
+  <text x="40" y="40" font-family="ui-monospace, monospace" font-size="12" font-weight="700" fill="#7C3AED">TF-IDF WEIGHTING · MATHEMATICAL FORMULATION &amp; NOTEBOOK CONFIG</text>
+
+  <rect x="40" y="68" width="360" height="164" rx="10" fill="#FFFFFF" stroke="#DDD6FE"/>
+  <text x="60" y="98" font-family="ui-monospace, monospace" font-size="12" font-weight="700" fill="#D97706">1. Term Frequency &amp; IDF</text>
+  <text x="60" y="130" font-family="ui-monospace, monospace" font-size="12.5" fill="#0F172A">TF(t, d) = count(t, d) / |d|</text>
+  <text x="60" y="160" font-family="ui-monospace, monospace" font-size="12.5" fill="#0F172A">IDF(t) = ln((1 + N) / (1 + df(t))) + 1</text>
+  <text x="60" y="190" font-family="ui-monospace, monospace" font-size="12.5" fill="#DB2777">TF-IDF(t, d) = TF(t, d) × IDF(t)</text>
+
+  <rect x="420" y="68" width="360" height="164" rx="10" fill="#FFFFFF" stroke="#DDD6FE"/>
+  <text x="440" y="98" font-family="ui-monospace, monospace" font-size="12" font-weight="700" fill="#DB2777">2. Illustrative Example (Not Model Output)</text>
+  <text x="440" y="130" font-family="ui-monospace, monospace" font-size="12" fill="#475569">Common word ("action", df=1154):</text>
+  <text x="440" y="150" font-family="ui-monospace, monospace" font-size="12" fill="#0F172A">  Lower IDF → moderate weight</text>
+  <text x="440" y="180" font-family="ui-monospace, monospace" font-size="12" fill="#475569">Rare term ("pandora", df=1):</text>
+  <text x="440" y="200" font-family="ui-monospace, monospace" font-size="12" fill="#D97706">  High IDF → strong signal</text>
+
+  <rect x="800" y="68" width="360" height="164" rx="10" fill="#FFFFFF" stroke="#7C3AED"/>
+  <text x="820" y="98" font-family="ui-monospace, monospace" font-size="12" font-weight="700" fill="#7C3AED">3. Verified Notebook Output</text>
+  <text x="820" y="130" font-family="ui-monospace, monospace" font-size="12" fill="#0F172A">TfidfVectorizer() (default)</text>
+  <text x="820" y="156" font-family="ui-monospace, monospace" font-size="12" fill="#0F172A">Shape: (4803, 17318) CSR</text>
+  <text x="820" y="182" font-family="ui-monospace, monospace" font-size="12" fill="#0F172A">Stored elements: 124,266</text>
+  <text x="820" y="208" font-family="ui-monospace, monospace" font-size="12" fill="#475569">L2-normalized float64 rows</text>
+</svg>
